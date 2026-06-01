@@ -111,7 +111,9 @@ export default function HomeSection({
           <div className="album-section home-browse-row">
             <div className="home-category-head">
               <h2 className="home-category-title">
-                <i className={row.iconClass} aria-hidden />
+                <span className="home-category-emoji" aria-hidden>
+                  {row.emoji || "🎵"}
+                </span>
                 {row.label}
               </h2>
               <button

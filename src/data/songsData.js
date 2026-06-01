@@ -106,11 +106,11 @@ const searchCategories = [
 ];
 
 const HOME_ROW_META = {
-  chill: { label: "Chill", iconClass: "bx bx-headphone" },
-  romantic: { label: "Romantic", iconClass: "bx bx-heart" },
-  energy: { label: "Energy", iconClass: "bx bx-bolt" },
-  sleep: { label: "Sleep", iconClass: "bx bx-moon" },
-  languages: { label: "Languages", iconClass: "bx bx-globe" },
+  chill: { label: "Chill", iconClass: "bx bx-headphone", emoji: "🎧" },
+  romantic: { label: "Romantic", iconClass: "bx bx-heart", emoji: "💞" },
+  energy: { label: "Energy", iconClass: "bx bx-bolt", emoji: "⚡" },
+  sleep: { label: "Sleep", iconClass: "bx bx-moon", emoji: "🌙" },
+  languages: { label: "Languages", iconClass: "bx bx-globe", emoji: "🌍" },
 };
 
 /** Fixed order for home; `languages` is always listed (even with 0 tracks). */
@@ -131,11 +131,13 @@ function buildHomeBrowseRows(data = songsData) {
     const meta = HOME_ROW_META[key] ?? {
       label: key,
       iconClass: "bx bx-music",
+      emoji: "🎵",
     };
     rows.push({
       rowId: `${key}HomeRow`,
       label: meta.label,
       iconClass: meta.iconClass,
+      emoji: meta.emoji,
       tracks: hasTracks
         ? list.map((song, index) => ({ lang: key, index, song }))
         : [],
