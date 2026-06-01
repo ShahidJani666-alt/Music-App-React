@@ -4,7 +4,6 @@ import { createRoot } from 'react-dom/client'
 import 'particles.js/particles.js'
 import { patchParticlesDeepExtend } from './particlesDeepExtendPatch.js'
 patchParticlesDeepExtend()
-import './oni.css'
 import './index.css'
 import App from './App.jsx'
 
